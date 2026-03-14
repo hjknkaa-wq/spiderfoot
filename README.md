@@ -740,6 +740,7 @@ All services are configured via environment variables (see `docker/env.example`)
 | [API Reference](documentation/api_reference.md) | REST + GraphQL API docs |
 | [Architecture Guide](documentation/ARCHITECTURE.md) | Microservices design |
 | [Docker Deployment](documentation/docker_deployment.md) | Container deployment guide |
+| [Production Deployment](documentation/production_deployment.md) | Production hardening, scaling, and operations |
 | [Module Guide](documentation/modules.md) | Understanding and writing modules |
 | [Module Migration](documentation/MODULE_MIGRATION_GUIDE.md) | Migrating to ModernPlugin |
 | [Active Scan Worker](documentation/active-scan-worker.md) | 33+ external tool integration |
