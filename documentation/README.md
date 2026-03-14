@@ -27,6 +27,7 @@ SpiderFoot features a modern dark-themed React SPA with real-time scan updates, 
 | FAQ | [FAQ](faq.md) |
 | Troubleshooting | [Troubleshooting](troubleshooting.md) |
 | Docker Deployment | [Docker Deployment](docker_deployment.md) |
+| Production Deployment | [Production Deployment](production_deployment.md) |
 | Architecture | [Architecture](ARCHITECTURE.md) |
 | Correlations Engine | [Correlations](correlations/correlation.md) |
 | Module Migration | [Module Migration Guide](MODULE_MIGRATION_GUIDE.md) |
